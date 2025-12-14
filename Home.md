@@ -6,5 +6,6 @@
 
 2. 참고 문서
   - [Datasheet](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#datasheet)
-  - [PinMap]()
+  - [PinMap](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#example-code)
+
 99. 기타
