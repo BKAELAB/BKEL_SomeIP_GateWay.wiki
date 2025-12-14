@@ -1,7 +1,7 @@
 # WIKI
 
 1. 프로젝트 요구사항 문서
-  - [개요](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EA%B0%9C%EC%9A%94#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
+  - [개요](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
   - [요구사항]()
 
 2. 참고 문서
