@@ -5,6 +5,6 @@
   - [요구사항](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 
 2. 참고 문서
-  - [Datasheet]()
+  - [Datasheet](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#datasheet)
   - [PinMap]()
 99. 기타
