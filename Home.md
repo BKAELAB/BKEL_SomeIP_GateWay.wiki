@@ -2,5 +2,5 @@
 
 ## 전체 시스템 아키텍쳐 구조도
 
-<img width="1300" height="759" alt="image" src="https://github.com/user-attachments/assets/4d517751-0667-4682-95fe-a764c4769424" />
+<img width="1291" height="761" alt="image" src="https://github.com/user-attachments/assets/256d1bd3-f3bb-468e-8d47-317415c66484" />
 
