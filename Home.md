@@ -1,11 +1,6 @@
 # WIKI
 
-1. 프로젝트 요구사항 문서
-  - [개요](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
-  - [요구사항](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+## 전체 시스템 아키텍쳐 구조도
 
-2. 참고 문서
-  - [Datasheet](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#datasheet)
-  - [PinMap](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#example-code)
+<img width="1739" height="759" alt="image" src="https://github.com/user-attachments/assets/4d517751-0667-4682-95fe-a764c4769424" />
 
-99. 기타
