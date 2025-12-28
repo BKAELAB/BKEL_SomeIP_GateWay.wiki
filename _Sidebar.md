@@ -10,7 +10,7 @@
   - [UserManual](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#datasheet)
   - [RTOSRef](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#RTOS)
   - [Nucleo Board Manual](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#Board)
-  - [JIRA튜토리얼](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#Board)
-  - [Github관련](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#Board)
 
 99. 기타
+  - [JIRA튜토리얼](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#Board)
+  - [Github관련](https://github.com/BKAELAB/tsw_bringup_f103rb/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C#Board)
